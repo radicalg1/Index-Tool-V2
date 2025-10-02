@@ -26,7 +26,7 @@ def find_terms_in_pdf(pdf_text_data, index_terms):
 
     return term_locations
 
-def main(): # DO NOT DO PAGE 586 IN INDEX, CHRIS HAS DONE IT MANUALLY
+def main():
     pdf_path = r"C:\Users\radic\Downloads\2025-2026 Catalog Draft.pdf"  # Update with your file path
     index_terms = [
         "Seat Adjustment Springs for Piper Aircraft",
@@ -205,3 +205,4 @@ def main(): # DO NOT DO PAGE 586 IN INDEX, CHRIS HAS DONE IT MANUALLY
 
 if __name__ == "__main__":
     main()
+
